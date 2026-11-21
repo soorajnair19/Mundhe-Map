@@ -1,5 +1,72 @@
 [
   {
+    "id": "fda-hotel-orchid-in-lonavala-and-pune-2026-11-21",
+    "review_status": "pending",
+    "queued_at": "2026-11-21T20:37:31.902Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-hotel-orchid-in-lonavala-and-pune",
+      "name": "Hotel Orchid In Lonavala and",
+      "normalized_name": "orchid in lonavala",
+      "address": null,
+      "locality": null,
+      "district": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.521839999999997,
+      "longitude": 73.85766000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Orchid%20In%20Lonavala%20and%20Pune%20Maharashtra",
+      "business_type": "hotel",
+      "created_at": "2026-11-21T20:37:31.902Z",
+      "updated_at": "2026-11-21T20:37:31.902Z"
+    },
+    "case": {
+      "id": "case-hotel-orchid-in-lonavala-and-pune-ingested",
+      "establishment_id": "est-hotel-orchid-in-lonavala-and-pune",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-11-21",
+      "summary": "Pune FDA Crackdown: The Fern, Hotel Orchid In Lonavala And Burger Barn Cafe Among 17 Licences Suspended &nbsp;&nbsp; NDTV Profit",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-11-21T20:37:31.902Z",
+      "updated_at": "2026-11-21T20:37:31.902Z",
+      "actions": [
+        {
+          "id": "case-hotel-orchid-in-lonavala-and-pune-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-11-21",
+          "description": "NDTV Profit report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-hotel-orchid-in-lonavala-and-pune-ingested-src-1",
+          "source_name": "NDTV Profit",
+          "source_type": "other_news",
+          "title": "Pune FDA Crackdown: The Fern, Hotel Orchid In Lonavala And Burger Barn Cafe Among 17 Licences Suspended",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjhLWXJRV25WZUhmTmZUS3NYRDdYNXFBdXZNR190R2xJd3lfYThJTnZfNXg0eHA5cENXck1uWFhVaXdNMnM5aWxVSDVuWEp2SHhvTTFEa2wtS19TQThUdGlSd3dHdXhCNGM2SjNiOTZ5RlgyT2VCd0liU2pLS0lHMWdjWFVvbnFWUGVMOHFnNlhNTHdTV05KQzlUOGlNYlAwSFJZd3FfWFlsb0FWQWhOcHpZd1RKaDBreTZBSER5OWw4NTJ2VFhFR3dCemRGZkhhZHNqWHQyM3ozRTg?oc=5",
+          "published_at": "2026-11-21",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-hotel-orchid-in-lonavala-and-pune-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-11-21",
+          "notes": "Pune FDA Crackdown: The Fern, Hotel Orchid In Lonavala And Burger Barn Cafe Among 17 Licences Suspended"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-multiple-mumbai-establishments-mumbai-2026-11-19",
     "review_status": "pending",
     "queued_at": "2026-11-19T22:20:59.479Z",
