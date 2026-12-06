@@ -1,5 +1,72 @@
 [
   {
+    "id": "fda-leopold-cafe-mh-2026-12-06",
+    "review_status": "pending",
+    "queued_at": "2026-12-06T22:00:23.840Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-leopold-cafe-mh",
+      "name": "Leopold Cafe",
+      "normalized_name": "leopold cafe",
+      "address": null,
+      "locality": null,
+      "district": "Maharashtra",
+      "city": null,
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.949099999999998,
+      "longitude": 75.85036,
+      "location_accuracy": "unknown",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Leopold%20Cafe%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-06T22:00:23.840Z",
+      "updated_at": "2026-12-06T22:00:23.840Z"
+    },
+    "case": {
+      "id": "case-leopold-cafe-mh-ingested",
+      "establishment_id": "est-leopold-cafe-mh",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-06",
+      "summary": "Leopold Cafe Licence Suspended by Maharashtra FDA &nbsp;&nbsp; Urban Acres",
+      "verification_status": "reported",
+      "confidence_score": 0.4,
+      "created_at": "2026-12-06T22:00:23.840Z",
+      "updated_at": "2026-12-06T22:00:23.840Z",
+      "actions": [
+        {
+          "id": "case-leopold-cafe-mh-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-06",
+          "description": "Urban Acres report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-leopold-cafe-mh-ingested-src-1",
+          "source_name": "Urban Acres",
+          "source_type": "other_news",
+          "title": "Leopold Cafe Licence Suspended by Maharashtra FDA",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VY25vQmtzcUtqTl9uQjF1Z04ySllNNjE2SDM5eTJlSk9GQzRoZlYtTVFDbjBmRWQwdFJVWjJPR1hPWVVhV3RsY0pIblo4S1pxMUJZV2U3cTVyZGdPc3AxSHVZejFmWUsweV9ZRU9UdFBKREQxdWtnRVl3?oc=5",
+          "published_at": "2026-12-06",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-leopold-cafe-mh-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-06",
+          "notes": "Leopold Cafe Licence Suspended by Maharashtra FDA"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-hotel-orchid-in-lonavala-and-pune-2026-11-21",
     "review_status": "pending",
     "queued_at": "2026-11-21T20:37:31.902Z",
