@@ -1,5 +1,150 @@
 [
   {
+    "id": "fda-leopold-cafe-mumbai-2026-12-08",
+    "review_status": "pending",
+    "queued_at": "2026-12-08T03:41:47.484Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-leopold-cafe-mumbai",
+      "name": "Leopold Cafe",
+      "normalized_name": "leopold cafe",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07492,
+      "longitude": 72.87854,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Leopold%20Cafe%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-08T03:41:47.484Z",
+      "updated_at": "2026-12-08T03:41:47.484Z"
+    },
+    "case": {
+      "id": "case-leopold-cafe-mumbai-ingested",
+      "establishment_id": "est-leopold-cafe-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-08",
+      "summary": "Video | Leopold Cafe Licence Suspended: Maharashtra FDA's Big Crackdown On Mumbai Restaurants &nbsp;&nbsp; NDTV",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-08T03:41:47.484Z",
+      "updated_at": "2026-12-08T03:41:47.484Z",
+      "actions": [
+        {
+          "id": "case-leopold-cafe-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-08",
+          "description": "NDTV report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-leopold-cafe-mumbai-ingested-src-1",
+          "source_name": "NDTV",
+          "source_type": "other_news",
+          "title": "Video | Leopold Cafe Licence Suspended: Maharashtra FDA's Big Crackdown On Mumbai Restaurants",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3JLZk1RcEZXTE5jQWZrVXlkeVJpLTBxMF9PVUZkczlXUEljVEFfNGs1b29XWURBLUcwU2Fua1VkWEg2QzRmT2NZUWVSSnNPbjh6X3BiUlpUM2RvU2hOZGFNX2JmQ1psZVY3dUVNYXEwZ01WTmd4RGxpcmstVG9nLWp0R1paRFA0TlZ2Slc3RDJKd1hMVFo5WE56Mk90M3Q1NXRPOHNXcGtMOUtNX2NTQU9UMm9yTmdCMVV3?oc=5",
+          "published_at": "2026-12-08",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-leopold-cafe-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-08",
+          "notes": "Video | Leopold Cafe Licence Suspended: Maharashtra FDA's Big Crackdown On Mumbai Restaurants"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-mumbai-s-historic-leopold-cafe-mumbai-2026-12-07",
+    "review_status": "pending",
+    "queued_at": "2026-12-08T03:41:47.484Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-mumbai-s-historic-leopold-cafe-mumbai",
+      "name": "Mumbai’s Historic Leopold Cafe",
+      "normalized_name": "mumbai s historic leopold cafe",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.074740000000002,
+      "longitude": 72.87818,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Mumbai%E2%80%99s%20Historic%20Leopold%20Cafe%20Mumbai%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-08T03:41:47.484Z",
+      "updated_at": "2026-12-08T03:41:47.484Z"
+    },
+    "case": {
+      "id": "case-mumbai-s-historic-leopold-cafe-mumbai-ingested",
+      "establishment_id": "est-mumbai-s-historic-leopold-cafe-mumbai",
+      "case_type": "raid",
+      "status": "inspected",
+      "inspection_date": null,
+      "action_date": "2026-12-07",
+      "summary": "Mumbai’s historic Leopold Cafe loses food licence following rat complaint and surprise FDA hygiene raid &nbsp;&nbsp; prameyanews.com",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-08T03:41:47.484Z",
+      "updated_at": "2026-12-08T03:41:47.484Z",
+      "actions": [
+        {
+          "id": "case-mumbai-s-historic-leopold-cafe-mumbai-ingested-act-1",
+          "action_type": "inspection",
+          "action_date": "2026-12-07",
+          "description": "prameyanews.com report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-mumbai-s-historic-leopold-cafe-mumbai-ingested-vio-1",
+          "violation_type": "pest_infestation",
+          "description": "Pest infestation reported in source"
+        },
+        {
+          "id": "case-mumbai-s-historic-leopold-cafe-mumbai-ingested-vio-2",
+          "violation_type": "poor_hygiene",
+          "description": "Hygiene lapses reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-mumbai-s-historic-leopold-cafe-mumbai-ingested-src-1",
+          "source_name": "prameyanews.com",
+          "source_type": "other_news",
+          "title": "Mumbai’s historic Leopold Cafe loses food licence following rat complaint and surprise FDA hygiene raid",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nVG9oamJmc0RtNXduV011RTFLVFdzcDdkcE1QZ1E1c1NFdzRtQkVHQVY4UW0wRUR6Mk1SSW5MaW9mQTRrMGZfOGVWM2hCaUhJcEhNQU1GUUJjYnV5UkdwVU9YdmhkdDJHQ09z?oc=5",
+          "published_at": "2026-12-07",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-mumbai-s-historic-leopold-cafe-mumbai-ingested-hist-1",
+          "status": "inspected",
+          "effective_date": "2026-12-07",
+          "notes": "Mumbai’s historic Leopold Cafe loses food licence following rat complaint and surprise FDA hygiene raid"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-leopold-cafe-mh-2026-12-06",
     "review_status": "pending",
     "queued_at": "2026-12-06T22:00:23.840Z",
