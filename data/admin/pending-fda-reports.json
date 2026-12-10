@@ -1,5 +1,145 @@
 [
   {
+    "id": "fda-im-handicapped-mh-2026-12-09",
+    "review_status": "pending",
+    "queued_at": "2026-12-10T05:09:49.583Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-im-handicapped-mh",
+      "name": "Im Handicapped",
+      "normalized_name": "im handicapped",
+      "address": null,
+      "locality": null,
+      "district": "Maharashtra",
+      "city": null,
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.9509,
+      "longitude": 75.85047999999999,
+      "location_accuracy": "unknown",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Im%20Handicapped%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-10T05:09:49.583Z",
+      "updated_at": "2026-12-10T05:09:49.583Z"
+    },
+    "case": {
+      "id": "case-im-handicapped-mh-ingested",
+      "establishment_id": "est-im-handicapped-mh",
+      "case_type": "other",
+      "status": "other",
+      "inspection_date": null,
+      "action_date": "2026-12-09",
+      "summary": "\"I'm Handicapped\": Maharashtra Food Safety Official Questions Suspension &nbsp;&nbsp; NDTV",
+      "verification_status": "reported",
+      "confidence_score": 0.4,
+      "created_at": "2026-12-10T05:09:49.583Z",
+      "updated_at": "2026-12-10T05:09:49.583Z",
+      "actions": [
+        {
+          "id": "case-im-handicapped-mh-ingested-act-1",
+          "action_type": "other",
+          "action_date": "2026-12-09",
+          "description": "NDTV report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-im-handicapped-mh-ingested-src-1",
+          "source_name": "NDTV",
+          "source_type": "other_news",
+          "title": "\"I'm Handicapped\": Maharashtra Food Safety Official Questions Suspension",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSy1UWEtRR3BVTlVPRGowUnFQeDg3N29zM1h3djlmc1lPSE53Z1Vvbk1odTVaUjB5b0hCekU2bUNVUjZhbU8zV3Bxc3QwZTFMdDZnQnkwamZpY1JVM25RUzk1QjJPOUhRWkRQU1doRC10RHNXMFdNLXpxVGtCVG9qLVhEOXpPZ0VsOGt2Q3VCdkh5SE00emJkU3htcnJaVjdnTzJDcDd3aDBXNnp2SFHSAbYBQVVfeXFMUF8tdHctbjR3VGtWU0dBZnFZUlRKNUJuZ2IxRm80cHdKamg2MGdrWkNGQ1pOYllYa2hZaVhrZDJJeEZJdGdwZ1NSeUYxZTJOVkNoNGZTX29tUUpnNUE1bUtTS08xaFY3NjR2aGFQZU1MVTdDYW50dXMxY1U1eWpRU19QdEFtckpXZGdJbkhyV3J0WU1NWnhjT3g3SVNCX1VXR2RmVDdxelBsTmRGZ2s4eF9vY3lWc0E?oc=5",
+          "published_at": "2026-12-09",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-im-handicapped-mh-ingested-hist-1",
+          "status": "other",
+          "effective_date": "2026-12-09",
+          "notes": "\"I'm Handicapped\": Maharashtra Food Safety Official Questions Suspension"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-pune-hotel-pune-2026-12-09",
+    "review_status": "pending",
+    "queued_at": "2026-12-10T05:09:49.583Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-pune-hotel-pune",
+      "name": "Pune Hotel",
+      "normalized_name": "pune",
+      "address": null,
+      "locality": null,
+      "district": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.521839999999997,
+      "longitude": 73.85730000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Pune%20Hotel%20Pune%20Maharashtra",
+      "business_type": "hotel",
+      "created_at": "2026-12-10T05:09:49.583Z",
+      "updated_at": "2026-12-10T05:09:49.583Z"
+    },
+    "case": {
+      "id": "case-pune-hotel-pune-ingested",
+      "establishment_id": "est-pune-hotel-pune",
+      "case_type": "licence_cancellation",
+      "status": "licence_cancelled",
+      "inspection_date": null,
+      "action_date": "2026-12-09",
+      "summary": "'Rat Head' In Veg Curry: Pune Hotel's Registration Cancelled. 18 Other Outlets Also Hit In FDA Raid &nbsp;&nbsp; NDTV Profit",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-10T05:09:49.583Z",
+      "updated_at": "2026-12-10T05:09:49.583Z",
+      "actions": [
+        {
+          "id": "case-pune-hotel-pune-ingested-act-1",
+          "action_type": "licence_cancelled",
+          "action_date": "2026-12-09",
+          "description": "NDTV Profit report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-pune-hotel-pune-ingested-vio-1",
+          "violation_type": "pest_infestation",
+          "description": "Pest infestation reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-pune-hotel-pune-ingested-src-1",
+          "source_name": "NDTV Profit",
+          "source_type": "other_news",
+          "title": "'Rat Head' In Veg Curry: Pune Hotel's Registration Cancelled. 18 Other Outlets Also Hit In FDA Raid",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVhQcUhwUGxLcFo0QnhCOWx5dXM1ekpQUDdmMENfQjFOdDNvWmZlaG95aUtWUFBxQTExWmUwSnR3NXhfWHJCSktNaXR3bTJtb1pPV3FDTUZIaERxeXFIZGFpWFRNcDVVY1V4QXVJeXhocGZZaVhYZTFZX2ROS1ZKSWJZeGpyTVRSQ3dua3FDV3lYR2xwLUFKQ3lLMHZTYTNKa1c3VFJ1eVdNeFNtV0tIQmROUVRfOHFVTW1MVTRKcjJtMWFFbTluVFBmaE5SamdkLVE?oc=5",
+          "published_at": "2026-12-09",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-pune-hotel-pune-ingested-hist-1",
+          "status": "licence_cancelled",
+          "effective_date": "2026-12-09",
+          "notes": "'Rat Head' In Veg Curry: Pune Hotel's Registration Cancelled. 18 Other Outlets Also Hit In FDA Raid"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-leopold-cafe-mumbai-2026-12-08",
     "review_status": "pending",
     "queued_at": "2026-12-08T03:41:47.484Z",
