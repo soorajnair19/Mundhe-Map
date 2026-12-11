@@ -1,5 +1,911 @@
 [
   {
+    "id": "fda-gauri-khans-mumbai-restaurant-torii-mumbai-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khans-mumbai-restaurant-torii-mumbai",
+      "name": "Gauri Khans Mumbai Restaurant TORII",
+      "normalized_name": "gauri khans mumbai torii",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.076900000000002,
+      "longitude": 72.87794000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khans%20Mumbai%20Restaurant%20TORII%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-gauri-khans-mumbai-restaurant-torii-mumbai-ingested",
+      "establishment_id": "est-gauri-khans-mumbai-restaurant-torii-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Gauri Khan's Mumbai restaurant TORII's licence suspended; FDA cites food safety and hygiene violations: R &nbsp;&nbsp; The Times of India",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-gauri-khans-mumbai-restaurant-torii-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-11",
+          "description": "The Times of India report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-gauri-khans-mumbai-restaurant-torii-mumbai-ingested-vio-1",
+          "violation_type": "poor_hygiene",
+          "description": "Hygiene lapses reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-gauri-khans-mumbai-restaurant-torii-mumbai-ingested-src-1",
+          "source_name": "The Times of India",
+          "source_type": "times_of_india",
+          "title": "Gauri Khan's Mumbai restaurant TORII's licence suspended; FDA cites food safety and hygiene violations: R",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQ1l6bDNGODZQbUducXN3ZGVMV0NoR1RYcXZpTXBPZkZlUGFfNUtTRzJfWC0tWjVrUEhTZEt1NklUNFEyMnN5MjRHaTI2UWxLeU9VSkYwTmRsM1QtQzB4NW1iZVA4bmpXc1NsU3NVd3gtNzF1Q3duV3MzUG16bWpEcG1OR1FjSkh0Y1NTUHhTQWZOLVROTXk1ajFSdkg4bU84Z1pIMmtTaGtaSEZJNGlSV2RIRllfeDFlMFhZUFV2TFM0NVZYWFRPTzRwUElqRF9lb05XYzQ1V3M3d0dLbC1IVVNidjQ4c0NWbWNnZktQS1FFaTFWa1lMQlNXb0VCVEhQNVNzc08xck4xWVBKUmQwRE5ybFBKdGRWYzA0dnZldFF1NHhVbE9QQV9weWjSAbICQVVfeXFMUHBOcWNjU1M2X2E4WW5vQ1B0ZnJJaUU2anprQUwySGMzTUNDQlNzZjNsa3VkSkI0U0swLXZYdnhrem9KdVVueWF4Tk9sQWx1TVdvQzJFbkJGd0JGQVppVXJ0ZVEtY2VYd3lsZjZZdGR1dDlLdEFHd2lBVDRWRmtaYkRJTnRwQU1OeDF3aDNmUm16TElnZklXSkRuTWVEUnhQX0s5cEFnMmFnUG5MZTU5S3N4MUFabTR2NDM4MmMySkZ6NHNOVG9ubDQxYXpQLWY5SURsMG5PSjEzQzFybHlGMmxOb29MbWhPYUx5ZGxJeDQtbVdSd256cnBiOEJRSzIwN2NYcFdNZDVJOC1CSXFNdTliNXd4UDdxeXlOQ1JVRjJkVDE2RTJlUWVpLTVPVDdhMkFR?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khans-mumbai-restaurant-torii-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-11",
+          "notes": "Gauri Khan's Mumbai restaurant TORII's licence suspended; FDA cites food safety and hygiene violations: R"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khans-restaurant-mumbai-2026-12-10",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khans-restaurant-mumbai",
+      "name": "Gauri Khans Restaurant",
+      "normalized_name": "gauri khans",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07456,
+      "longitude": 72.87794000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khans%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-gauri-khans-restaurant-mumbai-ingested",
+      "establishment_id": "est-gauri-khans-restaurant-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-10",
+      "summary": "Gauri Khan's Restaurant Torii Faces FDA Action In Mumbai, Licence Suspended After Food Safety Inspection &nbsp;&nbsp; News18",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-gauri-khans-restaurant-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-10",
+          "description": "News18 report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-gauri-khans-restaurant-mumbai-ingested-src-1",
+          "source_name": "News18",
+          "source_type": "other_news",
+          "title": "Gauri Khan's Restaurant Torii Faces FDA Action In Mumbai, Licence Suspended After Food Safety Inspection",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRXdMU1hmOTBRQUlmRV92Z2VUekFYU21ZWkF0S0pPMXl4MjIxZURCN0puekhScXRVWlVQd1U2THRKc3lOMVFGTVBJcXYxdUFvMnBMMVhnUTBOdFN4TkJldEItUHdYWV9yMi1YUTNQODVGNjNidGtSYUduSDhyRzhMXzBBVVhlVkpmQktOLUppUlNCWFNIZDdjTlN5dzdSY2lPR1NKRFdzOWpDQTd0cXYxSkRpQ2JDeEtLanNjNW05WUJMd2JOWVoxX0hoeXRYRmxjdlgzMzdEaTlTMkJ6MjlwYVdyR2RjUk4tSzVKbDRZbFdYUWV2cHlLVWh6VUo1d1Bnc3FPWmhpb9IBjAJBVV95cUxPM3ZuS19zVFFvZ3QzUzF4cG5vQmZZbW95amxLVG11QXphZFBDQjY1TlIzbXJzVmtfYV9DTmliSEtGeE1rU2ZNbGZRMUlFTVFMOVpZLXdxaFBlWnlWcXNKUDNOX2JXd09VUC01SWQ4Mkx2aHhVWW9qNTIwNTUwUDgtaEpOSm5sb3pJN3ZGUDA0clhNY3VKV1R2SmF0MGVkSEhCN09ScDlZREhEZTFHNEwtUV9MbTJxSlhNSC1iWDlRbGlsN29XYl9KbE9BU1ZJbThUU3hZNUZUc09ZSlV2dmk2WnNHbHBkWVVCWjhrR1V2YS1ZUlhiNThJTzdqQXMwQ0xqMGJGWkdnOWthQ3Jh?oc=5",
+          "published_at": "2026-12-10",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khans-restaurant-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-10",
+          "notes": "Gauri Khan's Restaurant Torii Faces FDA Action In Mumbai, Licence Suspended After Food Safety Inspection"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khans-mumbai-restaurant-mumbai-2026-12-10",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khans-mumbai-restaurant-mumbai",
+      "name": "Gauri Khans Mumbai Restaurant",
+      "normalized_name": "gauri khans mumbai",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07654,
+      "longitude": 72.87806,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khans%20Mumbai%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-gauri-khans-mumbai-restaurant-mumbai-ingested",
+      "establishment_id": "est-gauri-khans-mumbai-restaurant-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-10",
+      "summary": "Video | Gauri Khan's Mumbai Restaurant Torii Among 25 Food Outlets Whose Licences Have Been Suspended By FDA &nbsp;&nbsp; NDTV",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-gauri-khans-mumbai-restaurant-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-10",
+          "description": "NDTV report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-gauri-khans-mumbai-restaurant-mumbai-ingested-src-1",
+          "source_name": "NDTV",
+          "source_type": "other_news",
+          "title": "Video | Gauri Khan's Mumbai Restaurant Torii Among 25 Food Outlets Whose Licences Have Been Suspended By FDA",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcEd1XzU5Mm5XWHZNRlgwa3h0SnJCR3lMYzNQSFdzTlFlUkc3dHNUdTVDQjI4WjRMZWpjV2pucWZURldhS1ZacEN2SjVqQVdwakZ4NGp4MjVZOWg1MTJOUmkwTXdWVWtEYTN3SVhaZFY3bmp2VW5MWm9lODlVWWEwdjdDQ2hkdm5SQ0d5aUVEYmJiUktmbnAyT1lVVGhaVWF2S2hRVDY3Nkxac1NrRERzM2xEMjNUUU1ucWlzbkJBekMzQjFwUVlFcHppVGp0TE5f?oc=5",
+          "published_at": "2026-12-10",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khans-mumbai-restaurant-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-10",
+          "notes": "Video | Gauri Khan's Mumbai Restaurant Torii Among 25 Food Outlets Whose Licences Have Been Suspended By FDA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khans-restaurant-torii-mh-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khans-restaurant-torii-mh",
+      "name": "Gauri Khans Restaurant Torii",
+      "normalized_name": "gauri khans torii",
+      "address": null,
+      "locality": null,
+      "district": "Maharashtra",
+      "city": null,
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.95072,
+      "longitude": 75.85096,
+      "location_accuracy": "unknown",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khans%20Restaurant%20Torii%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-gauri-khans-restaurant-torii-mh-ingested",
+      "establishment_id": "est-gauri-khans-restaurant-torii-mh",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Gauri Khan's restaurant Torii's license suspended by FDA licences in Maharashtra; days after Karan Johar's &nbsp;&nbsp; The Economic Times",
+      "verification_status": "reported",
+      "confidence_score": 0.4,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-gauri-khans-restaurant-torii-mh-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-11",
+          "description": "The Economic Times report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-gauri-khans-restaurant-torii-mh-ingested-src-1",
+          "source_name": "The Economic Times",
+          "source_type": "other_news",
+          "title": "Gauri Khan's restaurant Torii's license suspended by FDA licences in Maharashtra; days after Karan Johar's",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxONHhDVjlZYjJlVnE1Qy1Nc1BMa3laeFkyMlltX0NNNjBEYlI3REszbUdSOUdXeVFHMnUwbEN4aHprazRJXzFtTEstSEJqQk0ybDVIQ00tQnlTbFNpZzRGeU9PLVNKeHBvN0NHU0V0M2pwQ19BMkpVYkNndlpJYWVFSDlPeDVIaXE4X2pPZUhWcEdmVHBnc0lhd3lWMGhOSE1JektPekNtTThFTEdrUEFqWUkxQ244OWtHVHpEdDladTFoWkZRQXZSNWMwU2Y3bGdVQnZiemRidVl1WXd1aHBZX0p2cTRDNUNLX3c4NWZHN09nM3gtNTR3ZFRTOFk2RXYzeHBPYW9ka1NSbFkwdmh4WnFCS19WMVZRVUwtcGVSWEdkeU1zN0Z0ekh1aDdyTmhkektZR3Jxa3NqaHlTeEwzanZnMnYxOWNHSGfSAc8CQVVfeXFMUHpxVkl5WXM4cHNYTk0tbDBjNzhndTJoWWdQQXlfVDNlUFI1ZjF6dGhRcno3SWJOS3V3b3ZVYUFTT0pNQW9DS3pMZHVwcHN1cmVLa1ZzX09BRmtJUnF0OW42cVcxUE15RHVUVGpmRTE1aTJueExPUl81bjV2WnpFc042bFl2UU9zNXZfckEySGVncEJhUXB5M3ppVHhRTGJ2bG43M2NjaHBOUE9xY0JsWjg4SUthZnd3RzFNZFpYSHc4bjVvYUNseUttNl9DYnlGWEE3SDhxam8yQ090YVFzb0l3RGp3NGVVOGpnazN4ZGVoODFDOU1iaW1FbHNpNDhUMHZmWUQxQ3VORkozWUxKLVRTaDh1VkVKeGtXSXBEdzdld3ktOUhOdnVLMUFuaElDTnFiZ2d5QTA3RGFEdW9QMnk2VUs3Z0N1NDViT1VZbmc?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khans-restaurant-torii-mh-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-11",
+          "notes": "Gauri Khan's restaurant Torii's license suspended by FDA licences in Maharashtra; days after Karan Johar's"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khan-restaurant-mh-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khan-restaurant-mh",
+      "name": "Gauri Khan Restaurant",
+      "normalized_name": "gauri khan",
+      "address": null,
+      "locality": null,
+      "district": "Maharashtra",
+      "city": null,
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.949099999999998,
+      "longitude": 75.8506,
+      "location_accuracy": "unknown",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khan%20Restaurant%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-gauri-khan-restaurant-mh-ingested",
+      "establishment_id": "est-gauri-khan-restaurant-mh",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Gauri Khan restaurant Tori license suspended by Maharashtra FDA over hygiene &nbsp;&nbsp; Zoom News",
+      "verification_status": "reported",
+      "confidence_score": 0.4,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-gauri-khan-restaurant-mh-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-11",
+          "description": "Zoom News report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-gauri-khan-restaurant-mh-ingested-vio-1",
+          "violation_type": "poor_hygiene",
+          "description": "Hygiene lapses reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-gauri-khan-restaurant-mh-ingested-src-1",
+          "source_name": "Zoom News",
+          "source_type": "other_news",
+          "title": "Gauri Khan restaurant Tori license suspended by Maharashtra FDA over hygiene",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0I5RjYyVGh1N0ctR2lOWjdjRjliSHRIRHZPa0hsWHRRLUl5eWxQNUx2U2pFalJpaUU5Xy1VMXgwWWprWVN1bVJfVTFJcV9JNnl6SFdQZXdqNmpwWXBkMUtvRFRHdUhCU3VkLXlkR3hYNUFXUm41em9HbllXS1BKd2xqTlBFQzhmT0JpYm5vS1lINERZNHpIUUpWUE50d1k4VnhKMklacllsUTdjUnMyWFBBSEJBdi15RHpUQtIBwgFBVV95cUxOdG1mTmNibmp5ZVFsdi1YeGItTllOTFA4Xy1hZjhlLVRMdGRMZlJjdUtBMXdBeFNTZG9CT1N2X1c4MXRtRXl6cWtyaUJOTmowZFNDaksxRUJkWVNta2N0QkdKR1pjdzMzSUw3Sm1vbGdUV1VMLTlpQ1dSUDJfUjhTU2k4Tm0zUGw4ZHZkZThoR1UwV0paYjl5ZUcweE5GeHNLMXZRM05LTWNsZXFoVFRvWnFHQlZHdlFVVXlTVU9QM01odw?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khan-restaurant-mh-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-11",
+          "notes": "Gauri Khan restaurant Tori license suspended by Maharashtra FDA over hygiene"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khan-s-mumbai-restaurant-mumbai-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khan-s-mumbai-restaurant-mumbai",
+      "name": "Gauri Khan’s Mumbai Restaurant",
+      "normalized_name": "gauri khan s mumbai",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07654,
+      "longitude": 72.87782,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khan%E2%80%99s%20Mumbai%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-gauri-khan-s-mumbai-restaurant-mumbai-ingested",
+      "establishment_id": "est-gauri-khan-s-mumbai-restaurant-mumbai",
+      "case_type": "other",
+      "status": "other",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Gauri Khan’s Mumbai Restaurant Torii Faces License Suspension Following Maharashtra FDA Crackdown on Food Safety Violations &nbsp;&nbsp; Zoom TV",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-gauri-khan-s-mumbai-restaurant-mumbai-ingested-act-1",
+          "action_type": "other",
+          "action_date": "2026-12-11",
+          "description": "Zoom TV report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-gauri-khan-s-mumbai-restaurant-mumbai-ingested-src-1",
+          "source_name": "Zoom TV",
+          "source_type": "other_news",
+          "title": "Gauri Khan’s Mumbai Restaurant Torii Faces License Suspension Following Maharashtra FDA Crackdown on Food Safety Violations",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTEhNbHRpbkQtQUVCaVJCVjlDaDVtTU1yX3VvN2dMVjhxalpMN2gyc3VZMDc1amQ1NmpKeWVnc0pqNXB2TkhyY045dzBJUWdTOEdjNDFxeUswb2F0Rm1QRDhSTU90TTA4WkNPdV85S3gwTXZpQWJpVWVQRXhraTZPUWlxTmNGRUEyZFlNVjhkc0JZSFNKcVZjM0loUFp0Slg3b2MwdC1JbVZOZlJXQ3lVc0lXS1ZVUEcxRVZHM3J1M1d2SDhkV05YbjFfc3JzOHdBNng3RHFrdkU2XzdR?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khan-s-mumbai-restaurant-mumbai-ingested-hist-1",
+          "status": "other",
+          "effective_date": "2026-12-11",
+          "notes": "Gauri Khan’s Mumbai Restaurant Torii Faces License Suspension Following Maharashtra FDA Crackdown on Food Safety Violations"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khan-s-torii-restaurant-mumbai-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khan-s-torii-restaurant-mumbai",
+      "name": "Gauri Khan’s Torii Restaurant",
+      "normalized_name": "gauri khan s torii",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07636,
+      "longitude": 72.87782,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khan%E2%80%99s%20Torii%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-gauri-khan-s-torii-restaurant-mumbai-ingested",
+      "establishment_id": "est-gauri-khan-s-torii-restaurant-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Gauri Khan’s Torii Restaurant Licence Suspended: FDA Flags Pest Infestation, Food Safety Lapses In Mumbai &nbsp;&nbsp; Asianet Newsable",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-gauri-khan-s-torii-restaurant-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-11",
+          "description": "Asianet Newsable report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-gauri-khan-s-torii-restaurant-mumbai-ingested-vio-1",
+          "violation_type": "pest_infestation",
+          "description": "Pest infestation reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-gauri-khan-s-torii-restaurant-mumbai-ingested-src-1",
+          "source_name": "Asianet Newsable",
+          "source_type": "other_news",
+          "title": "Gauri Khan’s Torii Restaurant Licence Suspended: FDA Flags Pest Infestation, Food Safety Lapses In Mumbai",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSHpSV2RQRlVJaXpPdDdqYlZzV295QTRjRTBIN1FTeGFtQm1aVjF4ZEdfWWwxZWlnb0ZXM1RxcTVKaVRaNmw1b1R0bmtEVnNNcy1ZNHlBX1lIdDhaRi1ZX0V4SUtuV2JpU3ZSYmQwOHRGaU9VQmtHWTEwN0dWSkdZX3QwQTUtYjRGMzl6bVQwb1ZBZlhrTS1xQ0V4eVYzbXotd3ZZbVYtUVVUcU9vUjhEZ1E0djUxS2lGQUY3OExORXhKbGNTLVl5bEYtRlJwODdwbnAzWFlEQldFbjhyM09keXdpbUpaazZmSXhJMTc2eXNsY1lmZnVPTlM2WC3SAYICQVVfeXFMTkJqUGIwcGJYMmpaemZZSTF3Y19INXpFb09Gc2RDNHBGWTlpT3B1V21sZ1VHWnpjT2pkUExZdTdkeXhuMmE2eUZjOGdTSzYtUFNwRkltTm9UYXdXbDI3UktabWFra3FsWjgtcXM2YXdYTzVRbXlmdDNEQS1oZnBZeUdCZHIyWU16aGszd1ZTbFktUTIyay1rR1dCMUM1dlUxREtpc29DYjNhMVhlak9YOGMyZnVfMzJqdjFJbVQ4UWxBWHVxaVI1Q0xCZHJHa2ZMMS1GNVdMUkFWZ2tibzlheUY5TnhXSlk4c3FVd01sVm0tczNzS3BWZnd6Tm5RTlJCVHhB?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khan-s-torii-restaurant-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-11",
+          "notes": "Gauri Khan’s Torii Restaurant Licence Suspended: FDA Flags Pest Infestation, Food Safety Lapses In Mumbai"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khan-linked-mumbai-restaurant-mumbai-2026-12-10",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khan-linked-mumbai-restaurant-mumbai",
+      "name": "Gauri Khan-linked Mumbai Restaurant",
+      "normalized_name": "gauri khan linked mumbai",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07546,
+      "longitude": 72.87794000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khan-linked%20Mumbai%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-gauri-khan-linked-mumbai-restaurant-mumbai-ingested",
+      "establishment_id": "est-gauri-khan-linked-mumbai-restaurant-mumbai",
+      "case_type": "other",
+      "status": "other",
+      "inspection_date": null,
+      "action_date": "2026-12-10",
+      "summary": "Gauri Khan-linked Mumbai restaurant among 25 eateries to face FDA licence suspension &nbsp;&nbsp; Dailyhunt",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-gauri-khan-linked-mumbai-restaurant-mumbai-ingested-act-1",
+          "action_type": "other",
+          "action_date": "2026-12-10",
+          "description": "Dailyhunt report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-gauri-khan-linked-mumbai-restaurant-mumbai-ingested-src-1",
+          "source_name": "Dailyhunt",
+          "source_type": "other_news",
+          "title": "Gauri Khan-linked Mumbai restaurant among 25 eateries to face FDA licence suspension",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZmU2aG1kZXlWbzhJTDJoVG5jMjVScDRvd1NUYlhHQzBvZE1LaHVWc3lUa0pPZjZVWDZwX0FWcG94RHNNQjJHOXVOV0x6WDEySnUwd1FKN3F5RXRvY1hsRlhkcFlBV3BJNUV5bUpVdmhjcnNFS2c5di1OcnVqQ2hLYmVKd3cxZHdjU0xsVElpNVBzTkRkNzBPSWhqNlZxZEViZGZYTElHYVNSR2VZZU1ja0tENENzWnZhelhPUTIyc2UyNldROHRZcUdJNkpCbnVQaXhNRTZ0V1dMNjJuTmV2SXo4NXNTOFNkMXRCVUowSUNkSXRYS3dHMmhUckFHTzZUS1E?oc=5",
+          "published_at": "2026-12-10",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khan-linked-mumbai-restaurant-mumbai-ingested-hist-1",
+          "status": "other",
+          "effective_date": "2026-12-10",
+          "notes": "Gauri Khan-linked Mumbai restaurant among 25 eateries to face FDA licence suspension"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-shah-rukh-khans-restaurant-mumbai-2026-12-10",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-shah-rukh-khans-restaurant-mumbai",
+      "name": "Shah Rukh Khans Restaurant",
+      "normalized_name": "shah rukh khans",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07564,
+      "longitude": 72.87866000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Shah%20Rukh%20Khans%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-shah-rukh-khans-restaurant-mumbai-ingested",
+      "establishment_id": "est-shah-rukh-khans-restaurant-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-10",
+      "summary": "Shah Rukh Khan's Restaurant Torii Faces FDA Action In Mumbai, Licence Suspended &nbsp;&nbsp; Oneindia",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-shah-rukh-khans-restaurant-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-10",
+          "description": "Oneindia report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-shah-rukh-khans-restaurant-mumbai-ingested-src-1",
+          "source_name": "Oneindia",
+          "source_type": "other_news",
+          "title": "Shah Rukh Khan's Restaurant Torii Faces FDA Action In Mumbai, Licence Suspended",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGhUYXRDUURuVHJMWTRjaW43S08wbEJPN1BfSTVZS2RmaXhtVjRSVDZJdWxWSEZZamlCVjlOdmZwdmlpTm9UdC1yM3hScTRteUZCamN0NkdnUVlDdnRKTk8yTDR5Q1B4WlA4TmpxRnA1WUt6ckUwbjhaUHN4V3ZvREI5MUxFdXNWN2UtT0Y5V3BldEJmZjZ1dnVndlBucjU5X1czU2tJTTdLaHVXazRiYWJuNFE5OTFzdUpSNGxR?oc=5",
+          "published_at": "2026-12-10",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-shah-rukh-khans-restaurant-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-10",
+          "notes": "Shah Rukh Khan's Restaurant Torii Faces FDA Action In Mumbai, Licence Suspended"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khan-mumbai-restaurant-mumbai-2026-12-10",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khan-mumbai-restaurant-mumbai",
+      "name": "Gauri Khan Mumbai Restaurant",
+      "normalized_name": "gauri khan mumbai",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07726,
+      "longitude": 72.87818,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khan%20Mumbai%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-gauri-khan-mumbai-restaurant-mumbai-ingested",
+      "establishment_id": "est-gauri-khan-mumbai-restaurant-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-10",
+      "summary": "Gauri Khan Mumbai Restaurant Shut Down: TORII Under FDA Scanner; Licence Suspended Over Food Safety Violation &nbsp;&nbsp; Filmibeat",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-gauri-khan-mumbai-restaurant-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-10",
+          "description": "Filmibeat report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-gauri-khan-mumbai-restaurant-mumbai-ingested-src-1",
+          "source_name": "Filmibeat",
+          "source_type": "other_news",
+          "title": "Gauri Khan Mumbai Restaurant Shut Down: TORII Under FDA Scanner; Licence Suspended Over Food Safety Violation",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ2laVGNiWkZVaC1fWDFsZHNfWGdQT29iekxqSmJvcUhISWUxUEloT2MxSGV4b0RxUWxLY2ZvR3lTeGJFRi1uSkxXRTlUbV8xUHV1Zld0ZVpuVzR5bFBDcGJEMVNmNUNmNG5JNFVtVUtjbEc3NWpJeW9kVkhKYmpBelVWZXNmNldzc1hYdXRYdWp6WExfNmY0SVRkTmd4SFlOXzU4WnBkNmt0cHUyd2YtN0NPc29rVFpqRkd5SEFDNGFUU1o3YjE2OFNsOXlqQmJGSlM5SVhOYzItNUJtN1dnOEkzNEVzLWNJVk5Z?oc=5",
+          "published_at": "2026-12-10",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khan-mumbai-restaurant-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-10",
+          "notes": "Gauri Khan Mumbai Restaurant Shut Down: TORII Under FDA Scanner; Licence Suspended Over Food Safety Violation"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-china-gate-mumbai-2026-12-10",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-china-gate-mumbai",
+      "name": "China Gate",
+      "normalized_name": "china gate",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.076,
+      "longitude": 72.87782,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=China%20Gate%20Mumbai%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-china-gate-mumbai-ingested",
+      "establishment_id": "est-china-gate-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-10",
+      "summary": "Tukaram Mundhe's Crackdown In Mumbai Continues, Licences Of China Gate, Banana Leaf Suspended By FDA &nbsp;&nbsp; NDTV Profit",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-china-gate-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-10",
+          "description": "NDTV Profit report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-china-gate-mumbai-ingested-src-1",
+          "source_name": "NDTV Profit",
+          "source_type": "other_news",
+          "title": "Tukaram Mundhe's Crackdown In Mumbai Continues, Licences Of China Gate, Banana Leaf Suspended By FDA",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVkZJaFVTa09ud1dYT3VaQjI1Q3EzVWhiOTNMNG9RS2Ita1p6V1FDa3A2SW50cDVqQnN2VnZTc1E0WF92Y3ByRHk0cDVtZzlIeDR6QXNfQ09tTHF2Y3Q5MXVsTmZZVG1KbGI4OThXbU9vZTNZVUxtUTJDSGVjeFRzM2NXdV9BT2V4UmZMMWFPel9LT2hjWURmWW1pRkNEWjlKYUNwUS1pa1RreWRvcjhMZXpkZFNOMWVaV3NpTnQ4RGp6NmdDUHdLcThobDVtRWN4OFQ4dkFn?oc=5",
+          "published_at": "2026-12-10",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-china-gate-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-10",
+          "notes": "Tukaram Mundhe's Crackdown In Mumbai Continues, Licences Of China Gate, Banana Leaf Suspended By FDA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-celebrity-linked-mumbai-restaurant-mumbai-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-celebrity-linked-mumbai-restaurant-mumbai",
+      "name": "Celebrity-linked Mumbai Restaurant",
+      "normalized_name": "celebrity linked mumbai",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07582,
+      "longitude": 72.87818,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Celebrity-linked%20Mumbai%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-celebrity-linked-mumbai-restaurant-mumbai-ingested",
+      "establishment_id": "est-celebrity-linked-mumbai-restaurant-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "The State Food and Drug Administration has suspended the licence of the restaurant TORII in Khar. This suspension is part of action against various restaurants for health and safety violations. Inspections revealed common issues such as pest infestations and improper food handling. Other establishments affected include Neuma and Scarlett House Cafe linked to Bollywood personalities. The FDA emphasizes that routine inspections led to these enforcement actions across the city.",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-celebrity-linked-mumbai-restaurant-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-11",
+          "description": "Times of India report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-celebrity-linked-mumbai-restaurant-mumbai-ingested-vio-1",
+          "violation_type": "pest_infestation",
+          "description": "Pest infestation reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-celebrity-linked-mumbai-restaurant-mumbai-ingested-src-1",
+          "source_name": "Times of India",
+          "source_type": "times_of_india",
+          "title": "Gauri Khan's TORII becomes the 3rd celebrity-linked Mumbai restaurant to lose its food licence in days, after Karan Johar's Neuma and Malaika Arora's Scarlett House",
+          "url": "https://timesofindia.indiatimes.com/city/mumbai/gauri-khans-torii-becomes-the-3rd-celebrity-linked-mumbai-restaurant-to-lose-its-food-licence-in-days-after-karan-johars-neuma-and-malaika-aroras-scarlett-house-fda-flags-violations-including-pest-infestation-poor-refrigeration-and-unhygienic-food-handling/articleshow/136639968.cms",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-celebrity-linked-mumbai-restaurant-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-11",
+          "notes": "Gauri Khan's TORII becomes the 3rd celebrity-linked Mumbai restaurant to lose its food licence in days, after Karan Johar's Neuma and Malaika Arora's Scarlett House"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-khar-restaurant-torii-co-owned-by-gauri-khan-mum-2026-12-10",
+    "review_status": "pending",
+    "queued_at": "2026-12-11T07:13:26.299Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-khar-restaurant-torii-co-owned-by-gauri-khan-mum",
+      "name": "Khar Restaurant TORII Co-owned By Gauri Khan",
+      "normalized_name": "khar torii owned by gauri khan",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07654,
+      "longitude": 72.87842,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Khar%20Restaurant%20TORII%20Co-owned%20By%20Gauri%20Khan%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z"
+    },
+    "case": {
+      "id": "case-khar-restaurant-torii-co-owned-by-gauri-khan-mum-ingested",
+      "establishment_id": "est-khar-restaurant-torii-co-owned-by-gauri-khan-mum",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-10",
+      "summary": "The Food and Drug Administration suspended the licences of several restaurants in Mumbai for hygiene violations. Among those establishments was TORII, co-owned by Gauri Khan, the wife of Shah Rukh Khan. Inspections revealed issues like pest infestations and improper food handling practices across these establishments. Other notable suspensions included those linked to Karan Johar and Malaika Arora, among others.",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-11T07:13:26.299Z",
+      "updated_at": "2026-12-11T07:13:26.299Z",
+      "actions": [
+        {
+          "id": "case-khar-restaurant-torii-co-owned-by-gauri-khan-mum-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-10",
+          "description": "Times of India report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-khar-restaurant-torii-co-owned-by-gauri-khan-mum-ingested-vio-1",
+          "violation_type": "pest_infestation",
+          "description": "Pest infestation reported in source"
+        },
+        {
+          "id": "case-khar-restaurant-torii-co-owned-by-gauri-khan-mum-ingested-vio-2",
+          "violation_type": "poor_hygiene",
+          "description": "Hygiene lapses reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-khar-restaurant-torii-co-owned-by-gauri-khan-mum-ingested-src-1",
+          "source_name": "Times of India",
+          "source_type": "times_of_india",
+          "title": "Maharashtra FDA suspends licence of Khar restaurant TORII co-owned by Gauri Khan, 3rd celebrity-linked eatery in days after Neuma and Scarlett House Cafe, 25 outlets suspended in all",
+          "url": "https://timesofindia.indiatimes.com/city/mumbai/maharashtra-fda-suspends-licence-of-khar-restaurant-torii-co-owned-by-gauri-khan-3rd-celebrity-linked-eatery-in-days-after-neuma-and-scarlett-house-cafe-25-outlets-suspended-in-all/articleshow/136630918.cms",
+          "published_at": "2026-12-10",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-khar-restaurant-torii-co-owned-by-gauri-khan-mum-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-10",
+          "notes": "Maharashtra FDA suspends licence of Khar restaurant TORII co-owned by Gauri Khan, 3rd celebrity-linked eatery in days after Neuma and Scarlett House Cafe, 25 outlets suspended in all"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-im-handicapped-mh-2026-12-09",
     "review_status": "pending",
     "queued_at": "2026-12-10T05:09:49.583Z",
