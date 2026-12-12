@@ -1,5 +1,352 @@
 [
   {
+    "id": "fda-gauri-khan-s-restaurant-challenges-maharashtra-f-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-12T07:09:37.143Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khan-s-restaurant-challenges-maharashtra-f",
+      "name": "Gauri Khan’s Restaurant Challenges Maharashtra FDA",
+      "normalized_name": "gauri khan s challenges maharashtra fda",
+      "address": null,
+      "locality": null,
+      "district": "Maharashtra",
+      "city": null,
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.94964,
+      "longitude": 75.85072,
+      "location_accuracy": "unknown",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khan%E2%80%99s%20Restaurant%20Challenges%20Maharashtra%20FDA%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z"
+    },
+    "case": {
+      "id": "case-gauri-khan-s-restaurant-challenges-maharashtra-f-ingested",
+      "establishment_id": "est-gauri-khan-s-restaurant-challenges-maharashtra-f",
+      "case_type": "other",
+      "status": "other",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Gauri Khan’s restaurant challenges Maharashtra FDA’s licence suspension in Bombay High Court &nbsp;&nbsp; Telegraph India",
+      "verification_status": "reported",
+      "confidence_score": 0.4,
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z",
+      "actions": [
+        {
+          "id": "case-gauri-khan-s-restaurant-challenges-maharashtra-f-ingested-act-1",
+          "action_type": "other",
+          "action_date": "2026-12-11",
+          "description": "Telegraph India report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-gauri-khan-s-restaurant-challenges-maharashtra-f-ingested-src-1",
+          "source_name": "Telegraph India",
+          "source_type": "other_news",
+          "title": "Gauri Khan’s restaurant challenges Maharashtra FDA’s licence suspension in Bombay High Court",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUV9rMlpyMkFjN2s5MUhMUzZNcklNaU1jNG4zQ1pLakhpRHVxZEI1eFBJVmR1Y2czZFk3MzJWdUN3Y2x5X3RXVy1QeElkVEFzWldkb2hoTnRhRUN2WmR6cElGT3VwRkMwNUZDSFdSNHFsLWFKSFlpZGxaTFhXOFEtdGtlbU02dXdIbVIxZlZQMkVZNzMtaU03TG5ScFVZUFNoRGszbi10SnRDc19yZ05URmdkVEphZTc2UHREUll3OEdrTVBaMkhHck9iR3dlb0ZnUXZreERhampVUkJSSmxiNNIB5gFBVV95cUxNejBxcmRNOXI4Slg4c2hlMk1SbFVta0ZXWThCSUZDV0tzQmV4MGJfM1ZYdTZtbmp2MnR3b2dZdjJQQ01Wck9uQkJuZzJpNkdGbU80dHN4U0w4eUpCbXZ3Y1lVaHFVeTBKRzk0RGlGNlBHWmR5bHFqUE1RSGw2LUh4SnN2REJMNmNHOV9od0J5WExJdlg3b2xuQ0lnZ0VzUmgySXhjUGc1M3lTYVlKdHNncklVVzRmR0xYQm82bU5UcFI4bFpILVhSOHZ1X3Y4c2ZlUE5BbVcxZldqazdGYzZ1Nm1idEJFQQ?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khan-s-restaurant-challenges-maharashtra-f-ingested-hist-1",
+          "status": "other",
+          "effective_date": "2026-12-11",
+          "notes": "Gauri Khan’s restaurant challenges Maharashtra FDA’s licence suspension in Bombay High Court"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khans-restaurant-mh-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-12T07:09:37.143Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khans-restaurant-mh",
+      "name": "Gauri Khans Restaurant",
+      "normalized_name": "gauri khans",
+      "address": null,
+      "locality": null,
+      "district": "Maharashtra",
+      "city": null,
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.949279999999998,
+      "longitude": 75.85072,
+      "location_accuracy": "unknown",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khans%20Restaurant%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z"
+    },
+    "case": {
+      "id": "case-gauri-khans-restaurant-mh-ingested",
+      "establishment_id": "est-gauri-khans-restaurant-mh",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Gauri Khan's Restaurant 'Tori' License Suspended by Maharashtra FDA &nbsp;&nbsp; Ratopati",
+      "verification_status": "reported",
+      "confidence_score": 0.4,
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z",
+      "actions": [
+        {
+          "id": "case-gauri-khans-restaurant-mh-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-11",
+          "description": "Ratopati report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-gauri-khans-restaurant-mh-ingested-vio-1",
+          "violation_type": "pest_infestation",
+          "description": "Pest infestation reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-gauri-khans-restaurant-mh-ingested-src-1",
+          "source_name": "Ratopati",
+          "source_type": "other_news",
+          "title": "Gauri Khan's Restaurant 'Tori' License Suspended by Maharashtra FDA",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlpNN2lHWUJnUjQydTlGNWVOUzZIT0hDQnM4alBUNm0zY0ltN1JkWEdRMnhFcS1ndm5HTHdfanZYS2NPaWZKdGFlcjduXy03X3hHSmFJVkFXZko5dzUwSVVJT19hTjY3bzZ5cUppb2xPVkhCWHpiSGl6ZlMtQndrVjRGMjZOYkEwajN2cnpBeUxOaDB1c2dlZEU0M0I3MDRmY0FRSA?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khans-restaurant-mh-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-11",
+          "notes": "Gauri Khan's Restaurant 'Tori' License Suspended by Maharashtra FDA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-lonavala-restaurant-maval-maratha-pune-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-12T07:09:37.143Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-lonavala-restaurant-maval-maratha-pune",
+      "name": "Lonavala Restaurant Maval Maratha",
+      "normalized_name": "lonavala maval maratha",
+      "address": null,
+      "locality": null,
+      "district": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.52058,
+      "longitude": 73.85706,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Lonavala%20Restaurant%20Maval%20Maratha%20Pune%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z"
+    },
+    "case": {
+      "id": "case-lonavala-restaurant-maval-maratha-pune-ingested",
+      "establishment_id": "est-lonavala-restaurant-maval-maratha-pune",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Pune: Lonavala Restaurant Maval Maratha’s FSSAI Licence Suspended Over Food Safety Violations &nbsp;&nbsp; Punekar News",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z",
+      "actions": [
+        {
+          "id": "case-lonavala-restaurant-maval-maratha-pune-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-11",
+          "description": "Punekar News report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-lonavala-restaurant-maval-maratha-pune-ingested-src-1",
+          "source_name": "Punekar News",
+          "source_type": "other_news",
+          "title": "Pune: Lonavala Restaurant Maval Maratha’s FSSAI Licence Suspended Over Food Safety Violations",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWVYyOGpyS3hqUy0wVlA0U1ZsMXY1VUtqY205akR1aEozZnZJTDR3eEJDQ050MEh0Vm0tbFdIZlFNQk9ZamVUWXczcjRuUmwxRncyNGthZUo0Wkt0SlVTZFlMN2xxWnVBcVVyWEI1N29RRUFyRHZzaVkwQ0o5UHl5Yk5mXzBDUWdkUUNuckp6eW9jUEdEU01BRWw1a2pyVUFjUDlZNlptWG9XcXd6NlNRS3RDY0tkOWk3Wkdn?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-lonavala-restaurant-maval-maratha-pune-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-11",
+          "notes": "Pune: Lonavala Restaurant Maval Maratha’s FSSAI Licence Suspended Over Food Safety Violations"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-says-restaurant-mumbai-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-12T07:09:37.143Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-says-restaurant-mumbai",
+      "name": "Says Restaurant",
+      "normalized_name": "says",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.076,
+      "longitude": 72.87794000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Says%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z"
+    },
+    "case": {
+      "id": "case-says-restaurant-mumbai-ingested",
+      "establishment_id": "est-says-restaurant-mumbai",
+      "case_type": "inspection",
+      "status": "inspected",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Gauri Khan’s Torii moves Bombay HC against FDA licence suspension, says restaurant scored 84% during inspection | Mumbai news &nbsp;&nbsp; Hindustan Times",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z",
+      "actions": [
+        {
+          "id": "case-says-restaurant-mumbai-ingested-act-1",
+          "action_type": "inspection",
+          "action_date": "2026-12-11",
+          "description": "Hindustan Times report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-says-restaurant-mumbai-ingested-src-1",
+          "source_name": "Hindustan Times",
+          "source_type": "hindustan_times",
+          "title": "Gauri Khan’s Torii moves Bombay HC against FDA licence suspension, says restaurant scored 84% during inspection | Mumbai news",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjhKaVl4RnktSXN4dVBsY3drNUc1ZjBlbDUzb3VTenltX0QyeHJIYUlOU0ZvTGROY3NUWUF1RThBcmZSYVA0R1dvYWJyMmVNN2FjYkpKR1gwNnowM2xTeHM1YUpmNDZiZ0toQ3NRa3o5M1gtb1VzVkNmcno3dHZVakZjdmJSc29LQjhJMDN3SFQ1RndaQW4xUFpIb1J1QnhiMWw3Tjc5SXloanZrdVhmbXk3ZnJLWkdUOGZ2VElYSTlPS0FYUEE3bHNLcU1EdzNzU3F6UENYNVVmX2ZxUVIwcdIB5gFBVV95cUxOcTVIWHpqMG1zRHB2ekxXNW0zSzMwQWpabXNIT0ZuYmJWQlpkRzNpSVZVd0piZ0l1VXkyeG5oMUxYamV0Zk9GTlVwM3g0ZFd4MzJoVjByYzFBcjZuRGhsZGxnTnVQLWh0V0N6VzZXWVlfSGhiRS1wc0h5ano3NTZJQndVYnJnX0VCc0k4ZjZLNXc5X1RGQXY0cDJna3JSQ0lQWi1sbTZmVHRxcW1XQmtLdDJqNDlLVFZkcklDRGd1V3o4SmE2UUJwcHhUZUIxdl85MzVqT2FWYTJ4Q1N6SVZZcjhOWDJvZw?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-says-restaurant-mumbai-ingested-hist-1",
+          "status": "inspected",
+          "effective_date": "2026-12-11",
+          "notes": "Gauri Khan’s Torii moves Bombay HC against FDA licence suspension, says restaurant scored 84% during inspection | Mumbai news"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-served-in-lonavala-s-maval-maratha-restaurant-pu-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-12T07:09:37.143Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-served-in-lonavala-s-maval-maratha-restaurant-pu",
+      "name": "Served In Lonavala’s Maval Maratha Restaurant",
+      "normalized_name": "served in lonavala s maval maratha",
+      "address": null,
+      "locality": null,
+      "district": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.519679999999997,
+      "longitude": 73.85694000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Served%20In%20Lonavala%E2%80%99s%20Maval%20Maratha%20Restaurant%20Pune%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z"
+    },
+    "case": {
+      "id": "case-served-in-lonavala-s-maval-maratha-restaurant-pu-ingested",
+      "establishment_id": "est-served-in-lonavala-s-maval-maratha-restaurant-pu",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "Ordering Shev Bhaji In A Restaurant ? Pune FDA Finds Expired Shev Served In Lonavala’s Maval Maratha Restaurant, License Suspended &nbsp;&nbsp; PUNE PULSE",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-12T07:09:37.143Z",
+      "updated_at": "2026-12-12T07:09:37.143Z",
+      "actions": [
+        {
+          "id": "case-served-in-lonavala-s-maval-maratha-restaurant-pu-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-11",
+          "description": "PUNE PULSE report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-served-in-lonavala-s-maval-maratha-restaurant-pu-ingested-vio-1",
+          "violation_type": "expired_food",
+          "description": "Expired food reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-served-in-lonavala-s-maval-maratha-restaurant-pu-ingested-src-1",
+          "source_name": "PUNE PULSE",
+          "source_type": "other_news",
+          "title": "Ordering Shev Bhaji In A Restaurant ? Pune FDA Finds Expired Shev Served In Lonavala’s Maval Maratha Restaurant, License Suspended",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU4xY1FKeXNtWl9nQkxVdTA4TnVUbmpmYjR2cjhuNTBIUG1IZTJBUkpiSWgxbDlGd1I3NF9qTnk0S2hZNzJGUUwyTXVJazRWd0Rxc3oxenZXa0lnajl4WWo3LXJTdWRlNzI1RlFIV2RVUmxIUzBLTHlOVmlQNDZaczJBWlE3blpIRXR4SUY5Y1FDVDlmUFU0MVRMZWdJdnNEcFhoZHV3SlhmTVJNbHVHRTFJR3FLcC1qc0Zxd1g1TXRGRE50cGdOVnpCZ3lCZk9YWEo1SXYtRm1hX1otQUJZRk9OMndfUQ?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-served-in-lonavala-s-maval-maratha-restaurant-pu-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-11",
+          "notes": "Ordering Shev Bhaji In A Restaurant ? Pune FDA Finds Expired Shev Served In Lonavala’s Maval Maratha Restaurant, License Suspended"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-gauri-khans-mumbai-restaurant-torii-mumbai-2026-12-11",
     "review_status": "pending",
     "queued_at": "2026-12-11T07:13:26.299Z",
