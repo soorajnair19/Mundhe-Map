@@ -1,5 +1,285 @@
 [
   {
+    "id": "fda-torii-challenges-maharashtra-fda-mumbai-2026-12-12",
+    "review_status": "pending",
+    "queued_at": "2026-12-13T05:41:00.251Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-torii-challenges-maharashtra-fda-mumbai",
+      "name": "Torii Challenges Maharashtra FDA",
+      "normalized_name": "torii challenges maharashtra fda",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07546,
+      "longitude": 72.87818,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Torii%20Challenges%20Maharashtra%20FDA%20Mumbai%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-13T05:41:00.251Z",
+      "updated_at": "2026-12-13T05:41:00.251Z"
+    },
+    "case": {
+      "id": "case-torii-challenges-maharashtra-fda-mumbai-ingested",
+      "establishment_id": "est-torii-challenges-maharashtra-fda-mumbai",
+      "case_type": "other",
+      "status": "other",
+      "inspection_date": null,
+      "action_date": "2026-12-12",
+      "summary": "Torii challenges Maharashtra FDA’s licence suspension in Bombay High Court — Mumbai &nbsp;&nbsp; NYOOOZ",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-13T05:41:00.251Z",
+      "updated_at": "2026-12-13T05:41:00.251Z",
+      "actions": [
+        {
+          "id": "case-torii-challenges-maharashtra-fda-mumbai-ingested-act-1",
+          "action_type": "other",
+          "action_date": "2026-12-12",
+          "description": "NYOOOZ report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-torii-challenges-maharashtra-fda-mumbai-ingested-src-1",
+          "source_name": "NYOOOZ",
+          "source_type": "other_news",
+          "title": "Torii challenges Maharashtra FDA’s licence suspension in Bombay High Court — Mumbai",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdTVoWjFYVHFKLVF0SkRIZm5QQUJNZzNkYmNTNnhxaFd4WjB5MlQzSUNmdnlEZEFrdUViYkZSS3JSX3BuOHlROEttNm14YUQwLXhNOTZTelVSd2Fxd2h4VzVZS2EzRENjd2xibnlRbVFFZWVqQUFUeDdYeUFnT20xNExiYktydTNDcy1TempUb0ZVczFGMF94LXNTZw?oc=5",
+          "published_at": "2026-12-12",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-torii-challenges-maharashtra-fda-mumbai-ingested-hist-1",
+          "status": "other",
+          "effective_date": "2026-12-12",
+          "notes": "Torii challenges Maharashtra FDA’s licence suspension in Bombay High Court — Mumbai"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-maval-maratha-pune-2026-12-11",
+    "review_status": "pending",
+    "queued_at": "2026-12-13T05:41:00.251Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-maval-maratha-pune",
+      "name": "Maval Maratha",
+      "normalized_name": "maval maratha",
+      "address": null,
+      "locality": null,
+      "district": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.52076,
+      "longitude": 73.85766000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Maval%20Maratha%20Pune%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-13T05:41:00.251Z",
+      "updated_at": "2026-12-13T05:41:00.251Z"
+    },
+    "case": {
+      "id": "case-maval-maratha-pune-ingested",
+      "establishment_id": "est-maval-maratha-pune",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-11",
+      "summary": "FDA Crackdown in Lonavala: Maval Maratha's Food Licence Reportedly Suspended Over Hygiene Violations &nbsp;&nbsp; Pune Mirror",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-13T05:41:00.251Z",
+      "updated_at": "2026-12-13T05:41:00.251Z",
+      "actions": [
+        {
+          "id": "case-maval-maratha-pune-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-11",
+          "description": "Pune Mirror report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-maval-maratha-pune-ingested-vio-1",
+          "violation_type": "poor_hygiene",
+          "description": "Hygiene lapses reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-maval-maratha-pune-ingested-src-1",
+          "source_name": "Pune Mirror",
+          "source_type": "other_news",
+          "title": "FDA Crackdown in Lonavala: Maval Maratha's Food Licence Reportedly Suspended Over Hygiene Violations",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUoydk44NjR3Vi1QZXI4ZXltbUkxSGFJdWs3NDFEZm8xUTY0cUdRQkQ3QURQYVJIRWRoNlptYndtTUgxWXpJWjllY1F1bnp1V0w1T3BhYUFsZF9lLVhYRTdCTkNUQU00TDF3ZDI1akVrUWgwNXlOQ3NEM0EyRVBxdk1ZX0FjZnFwYjN0T3JSclpsREVzNUkzOXZGbVdTU1dlUEpfcm1DMHhnZGpJeHgxdjZCYWk0QTdNd211aDAzRzBMZw?oc=5",
+          "published_at": "2026-12-11",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-maval-maratha-pune-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-11",
+          "notes": "FDA Crackdown in Lonavala: Maval Maratha's Food Licence Reportedly Suspended Over Hygiene Violations"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-dilliwala-dairy-pune-2026-12-12",
+    "review_status": "pending",
+    "queued_at": "2026-12-13T05:41:00.251Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-dilliwala-dairy-pune",
+      "name": "Dilliwala Dairy",
+      "normalized_name": "dilliwala dairy",
+      "address": null,
+      "locality": null,
+      "district": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.52058,
+      "longitude": 73.85766000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Dilliwala%20Dairy%20Pune%20Maharashtra",
+      "business_type": "bakery",
+      "created_at": "2026-12-13T05:41:00.251Z",
+      "updated_at": "2026-12-13T05:41:00.251Z"
+    },
+    "case": {
+      "id": "case-dilliwala-dairy-pune-ingested",
+      "establishment_id": "est-dilliwala-dairy-pune",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-12",
+      "summary": "Pune: Dilliwala Dairy, Wow! Momo and Bakers Bite Among 14 Food Outlets Suspended by Maharashtra FDA Over Hygiene Violations &nbsp;&nbsp; PUNE PULSE",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-13T05:41:00.251Z",
+      "updated_at": "2026-12-13T05:41:00.251Z",
+      "actions": [
+        {
+          "id": "case-dilliwala-dairy-pune-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-12",
+          "description": "PUNE PULSE report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-dilliwala-dairy-pune-ingested-vio-1",
+          "violation_type": "poor_hygiene",
+          "description": "Hygiene lapses reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-dilliwala-dairy-pune-ingested-src-1",
+          "source_name": "PUNE PULSE",
+          "source_type": "other_news",
+          "title": "Pune: Dilliwala Dairy, Wow! Momo and Bakers Bite Among 14 Food Outlets Suspended by Maharashtra FDA Over Hygiene Violations",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTTJ4OS04YWZOdkt4b3dkRnZtQUNIZGNucVVsM1pZNEFJWjdyTjA3X1lqRDMxeVZKbXBEMWF4UzhjNHhIX3ViSlBzMWswNXBaUFB4MlRKSTQzM0cxYnJtbVNWZ1FZRnlpNnRFTjdWVlJJTklnSkxweVdyLUdoV19zY05BWnhudnhzOXRFamU0M29OVU00ejVfaGtEc29NOUdveEFUQjdRa3lrdmwtLUswR1BJZDA1MnlGcW1NVC1zVmVRa25oZU1xZkZDdENQb1dVd3MwQThIcmJMSkR6Qnc?oc=5",
+          "published_at": "2026-12-12",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-dilliwala-dairy-pune-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-12",
+          "notes": "Pune: Dilliwala Dairy, Wow! Momo and Bakers Bite Among 14 Food Outlets Suspended by Maharashtra FDA Over Hygiene Violations"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-worked-even-on-diwali-pune-2026-12-12",
+    "review_status": "pending",
+    "queued_at": "2026-12-13T05:41:00.251Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-worked-even-on-diwali-pune",
+      "name": "Worked Even On Diwali",
+      "normalized_name": "worked even on diwali",
+      "address": null,
+      "locality": null,
+      "district": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.52112,
+      "longitude": 73.85766000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Worked%20Even%20On%20Diwali%20Pune%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-13T05:41:00.251Z",
+      "updated_at": "2026-12-13T05:41:00.251Z"
+    },
+    "case": {
+      "id": "case-worked-even-on-diwali-pune-ingested",
+      "establishment_id": "est-worked-even-on-diwali-pune",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-12",
+      "summary": "“Worked Even on Diwali”: Suspended Maharashtra FDA Officer Defends Herself Against Documentation Charges &nbsp;&nbsp; PUNE PULSE",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-13T05:41:00.251Z",
+      "updated_at": "2026-12-13T05:41:00.251Z",
+      "actions": [
+        {
+          "id": "case-worked-even-on-diwali-pune-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-12",
+          "description": "PUNE PULSE report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-worked-even-on-diwali-pune-ingested-src-1",
+          "source_name": "PUNE PULSE",
+          "source_type": "other_news",
+          "title": "“Worked Even on Diwali”: Suspended Maharashtra FDA Officer Defends Herself Against Documentation Charges",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVERKVXlPbTBKTWt2Y3FUYnBJTGpSQjFPQk1mRF9qQVQzX2MyY2dJbHk4R3I0enBwX0JWMW9SbmhyWXhDNFY1elBEWFJRR0ZQT1J3b3RYVzAwcXJHNlFwWFRqeUFzSW5GbVNpNHVrbEN6dVREWFRzS3hFZ1M2Rm5NY1hla2VpLUY3SUl3MUNqX2dobG9XNy1vUXhhcnhpU0tGNDhiWWRBT0FaSEZiSnkySUlDRWVEbi10MUVKdDRienpHczZv?oc=5",
+          "published_at": "2026-12-12",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-worked-even-on-diwali-pune-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-12",
+          "notes": "“Worked Even on Diwali”: Suspended Maharashtra FDA Officer Defends Herself Against Documentation Charges"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-gauri-khan-s-restaurant-challenges-maharashtra-f-2026-12-11",
     "review_status": "pending",
     "queued_at": "2026-12-12T07:09:37.143Z",
