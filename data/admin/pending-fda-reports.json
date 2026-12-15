@@ -1,5 +1,139 @@
 [
   {
+    "id": "fda-khans-torii-restaurant-mh-2026-12-14",
+    "review_status": "pending",
+    "queued_at": "2026-12-15T11:35:42.134Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-khans-torii-restaurant-mh",
+      "name": "Khans Torii Restaurant",
+      "normalized_name": "khans torii",
+      "address": null,
+      "locality": null,
+      "district": "Maharashtra",
+      "city": null,
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.949099999999998,
+      "longitude": 75.85036,
+      "location_accuracy": "unknown",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Khans%20Torii%20Restaurant%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-15T11:35:42.134Z",
+      "updated_at": "2026-12-15T11:35:42.134Z"
+    },
+    "case": {
+      "id": "case-khans-torii-restaurant-mh-ingested",
+      "establishment_id": "est-khans-torii-restaurant-mh",
+      "case_type": "other",
+      "status": "other",
+      "inspection_date": null,
+      "action_date": "2026-12-14",
+      "summary": "Khan's Torii restaurant withdraws challenge against Maharashtra FDA suspension &nbsp;&nbsp; NewsBytes",
+      "verification_status": "reported",
+      "confidence_score": 0.4,
+      "created_at": "2026-12-15T11:35:42.134Z",
+      "updated_at": "2026-12-15T11:35:42.134Z",
+      "actions": [
+        {
+          "id": "case-khans-torii-restaurant-mh-ingested-act-1",
+          "action_type": "other",
+          "action_date": "2026-12-14",
+          "description": "NewsBytes report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-khans-torii-restaurant-mh-ingested-src-1",
+          "source_name": "NewsBytes",
+          "source_type": "other_news",
+          "title": "Khan's Torii restaurant withdraws challenge against Maharashtra FDA suspension",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcWtqTFV6YkFxYlNFNlBzMm5hekI0SE5RcHc4MlNfcV9Ub01FT05UTk1faWNIUm5JOU1NWGF5b0JSQ190Uy1wZ0FWeEVHcThjc0VOb1owLTFPcmZrNERDcng1cTVxT3llb2VtY0xKYjllbmxlZmlRUkREdkVVclcxNzRzZEswQ201Qm5sVmZVYWFvOGhhRjlDMXdiME8zTndJejJMTnZ2MzVfMGJKNFF0eGplM0NmVERCUExKUlAxRlVVREZQYXAtMXhn?oc=5",
+          "published_at": "2026-12-14",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-khans-torii-restaurant-mh-ingested-hist-1",
+          "status": "other",
+          "effective_date": "2026-12-14",
+          "notes": "Khan's Torii restaurant withdraws challenge against Maharashtra FDA suspension"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-gauri-khans-torii-restaurant-pune-2026-12-14",
+    "review_status": "pending",
+    "queued_at": "2026-12-15T11:35:42.134Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-gauri-khans-torii-restaurant-pune",
+      "name": "Gauri Khans Torii Restaurant",
+      "normalized_name": "gauri khans torii",
+      "address": null,
+      "locality": null,
+      "district": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.51896,
+      "longitude": 73.85754,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gauri%20Khans%20Torii%20Restaurant%20Pune%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-15T11:35:42.134Z",
+      "updated_at": "2026-12-15T11:35:42.134Z"
+    },
+    "case": {
+      "id": "case-gauri-khans-torii-restaurant-pune-ingested",
+      "establishment_id": "est-gauri-khans-torii-restaurant-pune",
+      "case_type": "other",
+      "status": "other",
+      "inspection_date": null,
+      "action_date": "2026-12-14",
+      "summary": "Gauri Khan's Torii Restaurant Withdraws Bombay High Court Plea Against Maharashtra FDA Licence Suspension &nbsp;&nbsp; Pune City Live",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-15T11:35:42.134Z",
+      "updated_at": "2026-12-15T11:35:42.134Z",
+      "actions": [
+        {
+          "id": "case-gauri-khans-torii-restaurant-pune-ingested-act-1",
+          "action_type": "other",
+          "action_date": "2026-12-14",
+          "description": "Pune City Live report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-gauri-khans-torii-restaurant-pune-ingested-src-1",
+          "source_name": "Pune City Live",
+          "source_type": "other_news",
+          "title": "Gauri Khan's Torii Restaurant Withdraws Bombay High Court Plea Against Maharashtra FDA Licence Suspension",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUUV2MmUzOXJtcHJOa3ZuX093TDh5OE9vblBmSkVySThkRFpkdm5SVW9hakRSR3ZZd0otYU9vX3VuRUNoYVZyOXNMT0pmbDdxQlpmTElsR0N2V3JCdmN6Tk9VY0hKMDFPUXh2eW1HaW1TTUhUaDZldmppUWd0UDhzemFsOFlteGxzUjhVQ3J0VkZHb1RDcGsxN1JDLU5qeExNN21aS1kwOXhWZ2tkbEpvZzBXZV8zM3hRRi01SWx2WFNOamV4eDViMnN3ODBjcjdxWGVCbQ?oc=5",
+          "published_at": "2026-12-14",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-gauri-khans-torii-restaurant-pune-ingested-hist-1",
+          "status": "other",
+          "effective_date": "2026-12-14",
+          "notes": "Gauri Khan's Torii Restaurant Withdraws Bombay High Court Plea Against Maharashtra FDA Licence Suspension"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-hotel-athithi-pure-veg-pune-2026-12-13",
     "review_status": "pending",
     "queued_at": "2026-12-14T05:11:49.403Z",
