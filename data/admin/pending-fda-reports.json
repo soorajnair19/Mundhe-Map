@@ -1,5 +1,78 @@
 [
   {
+    "id": "fda-including-mumbais-iconic-bagdadi-restaurant-mumb-2026-12-18",
+    "review_status": "pending",
+    "queued_at": "2026-12-18T19:08:32.655Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-including-mumbais-iconic-bagdadi-restaurant-mumb",
+      "name": "Including Mumbais Iconic Bagdadi Restaurant",
+      "normalized_name": "including mumbais iconic bagdadi",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.076900000000002,
+      "longitude": 72.8777,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Including%20Mumbais%20Iconic%20Bagdadi%20Restaurant%20Mumbai%20Maharashtra",
+      "business_type": "hotel",
+      "created_at": "2026-12-18T19:08:32.655Z",
+      "updated_at": "2026-12-18T19:08:32.655Z"
+    },
+    "case": {
+      "id": "case-including-mumbais-iconic-bagdadi-restaurant-mumb-ingested",
+      "establishment_id": "est-including-mumbais-iconic-bagdadi-restaurant-mumb",
+      "case_type": "notice",
+      "status": "notice_issued",
+      "inspection_date": null,
+      "action_date": "2026-12-18",
+      "summary": "FDA suspended licences of 43 Mumbai food establishments after inspections from December 11 to 16. Inspectors examined 112 hotels, restaurants, dhabas and other businesses, while 37 establishments received improvement notices. Forty-two businesses faced hygiene-related citations, including Bagdadi Restaurant and Eastern Emporium’s Crystal in south Mumbai. Businesses operated in Fort, Churchgate, Dadar, western suburbs, Borivali and Dahisar, among other Mumbai areas.",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-18T19:08:32.655Z",
+      "updated_at": "2026-12-18T19:08:32.655Z",
+      "actions": [
+        {
+          "id": "case-including-mumbais-iconic-bagdadi-restaurant-mumb-ingested-act-1",
+          "action_type": "notice",
+          "action_date": "2026-12-18",
+          "description": "Times of India report"
+        }
+      ],
+      "violations": [
+        {
+          "id": "case-including-mumbais-iconic-bagdadi-restaurant-mumb-ingested-vio-1",
+          "violation_type": "poor_hygiene",
+          "description": "Hygiene lapses reported in source"
+        }
+      ],
+      "sources": [
+        {
+          "id": "case-including-mumbais-iconic-bagdadi-restaurant-mumb-ingested-src-1",
+          "source_name": "Times of India",
+          "source_type": "times_of_india",
+          "title": "Maharashtra FDA suspends licences of 43 food establishments, including Mumbai's iconic Bagdadi Restaurant and Crystal, after 112 inspections",
+          "url": "https://timesofindia.indiatimes.com/city/mumbai/maharashtra-fda-suspends-licences-of-43-food-establishments-including-iconic-bagdadi-restaurant-and-crystal-after-112-inspections/articleshow/136858446.cms",
+          "published_at": "2026-12-18",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-including-mumbais-iconic-bagdadi-restaurant-mumb-ingested-hist-1",
+          "status": "notice_issued",
+          "effective_date": "2026-12-18",
+          "notes": "Maharashtra FDA suspends licences of 43 food establishments, including Mumbai's iconic Bagdadi Restaurant and Crystal, after 112 inspections"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-khans-torii-restaurant-mh-2026-12-14",
     "review_status": "pending",
     "queued_at": "2026-12-15T11:35:42.134Z",
