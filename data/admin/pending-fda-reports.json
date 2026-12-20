@@ -1,5 +1,72 @@
 [
   {
+    "id": "fda-mumbais-leopold-cafe-mumbai-2026-12-20",
+    "review_status": "pending",
+    "queued_at": "2026-12-20T18:41:54.508Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-mumbais-leopold-cafe-mumbai",
+      "name": "Mumbais Leopold Cafe",
+      "normalized_name": "mumbais leopold cafe",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07618,
+      "longitude": 72.87830000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Mumbais%20Leopold%20Cafe%20Mumbai%20Maharashtra",
+      "business_type": "restaurant",
+      "created_at": "2026-12-20T18:41:54.508Z",
+      "updated_at": "2026-12-20T18:41:54.508Z"
+    },
+    "case": {
+      "id": "case-mumbais-leopold-cafe-mumbai-ingested",
+      "establishment_id": "est-mumbais-leopold-cafe-mumbai",
+      "case_type": "other",
+      "status": "other",
+      "inspection_date": null,
+      "action_date": "2026-12-20",
+      "summary": "Mumbai's Leopold Cafe Reopens After FDA Licence Suspension: How The 155-Year-Old Eatery Became A Historic L &nbsp;&nbsp; News18",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-20T18:41:54.508Z",
+      "updated_at": "2026-12-20T18:41:54.508Z",
+      "actions": [
+        {
+          "id": "case-mumbais-leopold-cafe-mumbai-ingested-act-1",
+          "action_type": "other",
+          "action_date": "2026-12-20",
+          "description": "News18 report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-mumbais-leopold-cafe-mumbai-ingested-src-1",
+          "source_name": "News18",
+          "source_type": "other_news",
+          "title": "Mumbai's Leopold Cafe Reopens After FDA Licence Suspension: How The 155-Year-Old Eatery Became A Historic L",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVDJRdG9kSGM2NEl3bEtELVljMGFYeXN6bm9vMHJRNklVU3ZpQzlOaXFzR1ZCZVRxc211UnVUVEc1OFhMTUJYWEdUNm9ObmI3bnFEMk9wSHo3YlJNQklrZ3RoUjlscUE1c1RYSF9NazBSTlpTekRiMTc2NWlRNkwyWnN5SE5uY040UGJQUWYyME5uTGxjWXN6Q3I1TlBxcGFKX1Vsc3I3dmJUTng1ZHZ2aUhWN203aHZNR1lKeHdoT1MweS1RQ1o5ZF9tS2w3U0R5WGJVSks1V1poQUp1d2kyckJQazhQTGlCVjVZSFBlWlREdWwwTEpN0gH8AUFVX3lxTE9aRVZsWDgxM3FweEZ0WmZUYWRjbjNHLU1LeVRPMjVpQzBqQmV6M0FyX1RhZVB5LXpqdHJxUmxHNy1paUZXMldvR3dCRDViYkJlYWNDNTN6VTlMSGllQ2hHN3RTcVZNcURWUkxodFZXb09Ia0Z4UWZWTnFUb2I1enBrcTdxYnFjVjZoMTdHQ2pDOW11alhaWmllbklFc0NHTHZ5dWhGdjFuTVNIZnRsV1lVazhOZVE5Zy1VSFRwenRibE8yNExzM3EzYkt3U0xGRnJOWE15c1FlZE9weEd2YTBuRFdZaXg4Y1ZrZ3luaXNkTVViOG9iUzJGY2E0ZQ?oc=5",
+          "published_at": "2026-12-20",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-mumbais-leopold-cafe-mumbai-ingested-hist-1",
+          "status": "other",
+          "effective_date": "2026-12-20",
+          "notes": "Mumbai's Leopold Cafe Reopens After FDA Licence Suspension: How The 155-Year-Old Eatery Became A Historic L"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-including-mumbais-iconic-bagdadi-restaurant-mumb-2026-12-18",
     "review_status": "pending",
     "queued_at": "2026-12-18T19:08:32.655Z",
