@@ -1,5 +1,139 @@
 [
   {
+    "id": "fda-bikaner-sweet-mh-2026-12-21",
+    "review_status": "pending",
+    "queued_at": "2026-12-21T22:11:19.753Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-bikaner-sweet-mh",
+      "name": "Bikaner Sweet",
+      "normalized_name": "bikaner sweet",
+      "address": null,
+      "locality": null,
+      "district": "Maharashtra",
+      "city": null,
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.951259999999998,
+      "longitude": 75.85072,
+      "location_accuracy": "unknown",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Bikaner%20Sweet%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-21T22:11:19.753Z",
+      "updated_at": "2026-12-21T22:11:19.753Z"
+    },
+    "case": {
+      "id": "case-bikaner-sweet-mh-ingested",
+      "establishment_id": "est-bikaner-sweet-mh",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-21",
+      "summary": "Licences of Bikaner Sweet, 3 other outlets suspended in Maharashtra FDA crackdown &nbsp;&nbsp; India Today",
+      "verification_status": "reported",
+      "confidence_score": 0.4,
+      "created_at": "2026-12-21T22:11:19.753Z",
+      "updated_at": "2026-12-21T22:11:19.753Z",
+      "actions": [
+        {
+          "id": "case-bikaner-sweet-mh-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-21",
+          "description": "India Today report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-bikaner-sweet-mh-ingested-src-1",
+          "source_name": "India Today",
+          "source_type": "other_news",
+          "title": "Licences of Bikaner Sweet, 3 other outlets suspended in Maharashtra FDA crackdown",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeXF3R2JUNzF0NEpzWVJiak44dlZiZTlVdVVVVFd0a0I0U2NUN3ZkRml3R0VhdU94ZUh2bnkxajJsSTZkcW5fYmFGb2VHNzB1SlNTSU5YZXlXYUtMX0d2TTZySnN5M2x2Rmw4c0RTVGVzOUZfeVc3X1VBbFNXbkc2d2J5TkJCWnRIS2VXcWpSQjFnQm83MGF2amZHQVBXRjlxSjJaN1NYbk1SUS14SGFYWHBqUzJKcjVVWElIM1RnU1hZTUg1bXBnem8wU0Rvb2V0Q2ZRMmtabHBwSG_SAeABQVVfeXFMTW9GYXRCb2R4WHNxS1pULVNHUW5yVkdFVlRucDJQZnR6cmpEbTJOV1hHTjZZRU5TRk54Ym9hWEl3V3oyZ0picVZxVzIwbzdYcXFrY204WFNQWjZNMDc4b2NjSkw5NXhMa0NYUTkwa0FaeXA2d25XVkswa0ttUUhGSm9qS1h0ZVNrSWJ4VFZHM3QyR0cwLUpiV192UzVkX0RKaE1ITml0eGpNQnNUR2JDVTdZVEwyeU5KTFA0ZEQyTXI2QzJWeHM0LXhwTDloRHdua19tSGEzbndIYkdRT1ZUbEU?oc=5",
+          "published_at": "2026-12-21",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-bikaner-sweet-mh-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-21",
+          "notes": "Licences of Bikaner Sweet, 3 other outlets suspended in Maharashtra FDA crackdown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fda-year-old-leopold-cafe-mumbai-2026-12-21",
+    "review_status": "pending",
+    "queued_at": "2026-12-21T22:11:19.753Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-year-old-leopold-cafe-mumbai",
+      "name": "Year-Old Leopold Cafe",
+      "normalized_name": "year old leopold cafe",
+      "address": null,
+      "locality": null,
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.07672,
+      "longitude": 72.87794000000001,
+      "location_accuracy": "approximate",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Year-Old%20Leopold%20Cafe%20Mumbai%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-21T22:11:19.753Z",
+      "updated_at": "2026-12-21T22:11:19.753Z"
+    },
+    "case": {
+      "id": "case-year-old-leopold-cafe-mumbai-ingested",
+      "establishment_id": "est-year-old-leopold-cafe-mumbai",
+      "case_type": "licence_suspension",
+      "status": "licence_suspended",
+      "inspection_date": null,
+      "action_date": "2026-12-21",
+      "summary": "Mumbai’s 155-Year-Old Leopold Cafe Reopens After FDA Suspended Its Food Licence &nbsp;&nbsp; English Bombay Samachar",
+      "verification_status": "reported",
+      "confidence_score": 0.55,
+      "created_at": "2026-12-21T22:11:19.753Z",
+      "updated_at": "2026-12-21T22:11:19.753Z",
+      "actions": [
+        {
+          "id": "case-year-old-leopold-cafe-mumbai-ingested-act-1",
+          "action_type": "licence_suspended",
+          "action_date": "2026-12-21",
+          "description": "English Bombay Samachar report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-year-old-leopold-cafe-mumbai-ingested-src-1",
+          "source_name": "English Bombay Samachar",
+          "source_type": "other_news",
+          "title": "Mumbai’s 155-Year-Old Leopold Cafe Reopens After FDA Suspended Its Food Licence",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JX3pmeG51WXZibk85UmFfMUJJM1dFR1JoS25NSHNlS3Y1SGhocU5vQ1lvUEd4WjRIQ3VyeEU3S3A1MlJkNF9jVWNqdmJVbFg5X3lRc19VbUJuZ2NBYTNGTUFvb05DMEFjVlZJdjhiVQ?oc=5",
+          "published_at": "2026-12-21",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-year-old-leopold-cafe-mumbai-ingested-hist-1",
+          "status": "licence_suspended",
+          "effective_date": "2026-12-21",
+          "notes": "Mumbai’s 155-Year-Old Leopold Cafe Reopens After FDA Suspended Its Food Licence"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-mumbais-leopold-cafe-mumbai-2026-12-20",
     "review_status": "pending",
     "queued_at": "2026-12-20T18:41:54.508Z",
