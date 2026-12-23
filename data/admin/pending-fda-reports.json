@@ -1,5 +1,72 @@
 [
   {
+    "id": "fda-multiple-maharashtra-establishments-mh-2026-12-23",
+    "review_status": "pending",
+    "queued_at": "2026-12-23T20:03:58.542Z",
+    "rejection_reason": null,
+    "rejection_notes": null,
+    "duplicate_of_case_id": null,
+    "establishment": {
+      "id": "est-multiple-maharashtra-establishments-mh",
+      "name": "Multiple Maharashtra establishments",
+      "normalized_name": "multiple maharashtra establishments",
+      "address": null,
+      "locality": null,
+      "district": "Maharashtra",
+      "city": null,
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.949099999999998,
+      "longitude": 75.85,
+      "location_accuracy": "unknown",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Multiple%20Maharashtra%20establishments%20Maharashtra",
+      "business_type": "other",
+      "created_at": "2026-12-23T20:03:58.542Z",
+      "updated_at": "2026-12-23T20:03:58.542Z"
+    },
+    "case": {
+      "id": "case-multiple-maharashtra-establishments-mh-ingested",
+      "establishment_id": "est-multiple-maharashtra-establishments-mh",
+      "case_type": "sealing",
+      "status": "sealed",
+      "inspection_date": null,
+      "action_date": "2026-12-23",
+      "summary": "Maharashtra FDA suspends 16 food licences; 8 arrested, 6 establishments sealed &nbsp;&nbsp; Mid-Day",
+      "verification_status": "reported",
+      "confidence_score": 0.3,
+      "created_at": "2026-12-23T20:03:58.542Z",
+      "updated_at": "2026-12-23T20:03:58.542Z",
+      "actions": [
+        {
+          "id": "case-multiple-maharashtra-establishments-mh-ingested-act-1",
+          "action_type": "business_sealed",
+          "action_date": "2026-12-23",
+          "description": "Mid-Day report"
+        }
+      ],
+      "violations": [],
+      "sources": [
+        {
+          "id": "case-multiple-maharashtra-establishments-mh-ingested-src-1",
+          "source_name": "Mid-Day",
+          "source_type": "mid_day",
+          "title": "Maharashtra FDA suspends 16 food licences; 8 arrested, 6 establishments sealed",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcXU2eFlEeWJ4dnFZeFZVRDFjcTRIWUd6WDVqSDZ4OXlnS1FWcm9lVjRoeDVobE4zRjNiQXBhaU5tNElxc09rNUg2R05QM1RwaWdXdHFjN1luZjdLNVRDTXVxWFB0dTNLQVM0WUtTRFdKdDBKRGV3aWxNZV82MExNTURySFQzMFdrTEJfZ1pJLWhUc1BPdWk3UWZuT1ZPRk8ycmJlVGMtOGdjYTZPRGl3MVlHYVl2TGhmcVNXRUFyNmFuMG5jM3huZDg0YmZUeHpYaWxzVjFBYWxtQlc4eWRYMG4xdU1GMXFqQmdTQk9UUQ?oc=5",
+          "published_at": "2026-12-23",
+          "is_primary": true
+        }
+      ],
+      "status_history": [
+        {
+          "id": "case-multiple-maharashtra-establishments-mh-ingested-hist-1",
+          "status": "sealed",
+          "effective_date": "2026-12-23",
+          "notes": "Maharashtra FDA suspends 16 food licences; 8 arrested, 6 establishments sealed"
+        }
+      ]
+    }
+  },
+  {
     "id": "fda-bikaner-sweet-mh-2026-12-21",
     "review_status": "pending",
     "queued_at": "2026-12-21T22:11:19.753Z",
